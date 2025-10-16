@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+
+
+.lista{ 
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.navbar{
+    background-color: rgb(37, 37, 92);
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    padding: 30px;
+    color: white;
+
+}
+
+
+
+#imagem {
+    cursor: pointer; /* transforma a seta em mãozinha */
+    transition: background-color 0.3s ease; /*para colocar uma transição suave*/
+}
+
+#imagem :hover{
+    background-color: rgb(42, 87, 233);
+
+}
+
+.navbar li {
+    cursor : pointer;
+    transition: background-color 0.3 ease;
+    text-align: center;
+
+
+}
+
+#a:hover{
+    background-color:rgb(42, 87, 233);
+}
+
+#b:hover{
+    background-color:rgb(42, 87, 233) ;
+}
+
+#c:hover{
+    background-color: rgb(42, 87, 233);
+}
+
+#d:hover{
+    background-color: rgb(42, 87, 233);
+}
+
+#e:hover{
+    background-color: rgb(42, 87, 233);
+}
+
+#f:hover{
+    background-color: rgb(42, 87, 233);
+
+}
+
+
+#titulo1{
+    text-align: center;
+    margin-top: 80px;
+    font-size: 50px;
+}
+
+
+#titulo2{
+    text-align: center;
+    margin-top: 0px;
+    font-size: 50px;
+}
+
+#subtítulo1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+#subtítulo2{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
