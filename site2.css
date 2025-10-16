@@ -45,7 +45,7 @@
 }
 
 .navbar li {
-    cursor : pointer;
+    cursor : pointer; 
     transition: background-color 0.3 ease;
     text-align: center;
 
@@ -53,27 +53,27 @@
 }
 
 #a:hover{
-    background-color:rgb(42, 87, 233);
+    background-color:rgb(72, 100, 192);
 }
 
 #b:hover{
-    background-color:rgb(42, 87, 233) ;
+    background-color:rgb(72, 100, 192) ;
 }
 
 #c:hover{
-    background-color: rgb(42, 87, 233);
+    background-color: rgb(72, 100, 192);
 }
 
 #d:hover{
-    background-color: rgb(42, 87, 233);
+    background-color: rgb(72, 100, 192);
 }
 
 #e:hover{
-    background-color: rgb(42, 87, 233);
+    background-color: rgb(72, 100, 192);
 }
 
 #f:hover{
-    background-color: rgb(42, 87, 233);
+    background-color: rgb(72, 100, 192);
 
 }
 
